@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Pesquisa de Satisfação - BAIN MEDICAL</title>
+
+<style>
+  body {
+    font-family: Arial;
+    background: #f5f5f5;
+    padding: 20px;
+  }
+
+  .container {
+    background: white;
+    max-width: 1000px;
+    margin: auto;
+    border: 2px solid black;
+  }
+
+  .topo {
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+
+  .header {
+    background: yellow;
+    text-align: center;
+    font-weight: bold;
+    padding: 10px;
+    font-size: 18px;
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+  }
+
+  .subheader {
+    text-align: center;
+    padding: 5px;
+    font-weight: bold;
+    border-bottom: 2px solid black;
+  }
+
+  .info {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 5px;
+    padding: 10px;
+    border-bottom: 2px solid black;
+  }
+
+  .info input {
+    width: 100%;
+    padding: 5px;
+  }
+
+  .objetivo {
+    padding: 10px;
+    border-bottom: 2px solid black;
+    text-align: center;
+    font-weight: bold;
+  }
+
+  .escala {
+    padding: 10px;
+    border-bottom: 2px solid black;
+    text-align: center;
+  }
+
+  .conteudo {
+    display: flex;
+  }
+
+  .tabela {
+    width: 70%;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  th, td {
+    border: 1px solid black;
+    padding: 8px;
+  }
+
+  th {
+    background: #ddd;
+  }
+
+  select {
+    width: 100%;
+  }
+
+  .logo {
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .logo img {
+    max-width: 90%;
+  }
+
+  .footer {
+    text-align: center;
+    padding: 15px;
+    border-top: 2px solid black;
+  }
+
+  button {
+    padding: 12px 20px;
+    background: #2ed573;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: #20bf6b;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="topo">
+EMISSÃO: 02/04/2026
+</div>
+
+<div class="header">
+Pesquisa de Satisfação de Clientes – BAIN MEDICAL
+</div>
+
+<div class="subheader">
+RE:011 - VERSÃO: 01
+</div>
+
+<div class="info">
+<label>EMPRESA:</label><input name="empresa">
+<label>CNPJ:</label><input name="cnpj">
+<label>TELEFONE:</label><input name="telefone">
+<label>EMAIL:</label><input name="email">
+</div>
+
+<div class="objetivo">
+Objetivo: Avaliar a percepção dos clientes sobre qualidade, entrega e atendimento
+</div>
+
+<div class="escala">
+1 = Muito insatisfeito | 2 = Insatisfeito | 3 = Neutro | 4 = Satisfeito | 5 = Muito satisfeito
+</div>
+
+<form id="form">
+
+<div class="conteudo">
+
+<div class="tabela">
+
+<table>
+<tr>
+  <th>Critério</th>
+  <th>Nota (1-5)</th>
+</tr>
+
+<tr><td>Qualidade dos produtos</td>
+<td><select name="qualidade"><option></option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></td></tr>
+
+<tr><td>Variedade de produtos</td>
+<td><select name="variedade"><option></option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></td></tr>
+
+<tr><td>Confiabilidade</td>
+<td><select name="confiabilidade"><option></option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></td></tr>
+
+<tr><td>Prazo de entrega</td>
+<td><select name="prazo"><option></option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></td></tr>
+
+<tr><td>Condição de entrega</td>
+<td><select name="condicao"><option></option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></td></tr>
+
+<tr><td>Atendimento comercial</td>
+<td><select name="atendimento"><option></option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></td></tr>
+
+<tr><td>Agilidade no atendimento</td>
+<td><select name="agilidade"><option></option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></td></tr>
+
+<tr><td>Suporte técnico</td>
+<td><select name="suporte"><option></option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></td></tr>
+
+<tr><td>Pós-venda</td>
+<td><select name="posvenda"><option></option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></td></tr>
+
+<tr><td>Facilidade de comunicação</td>
+<td><select name="comunicacao"><option></option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></td></tr>
+
+</table>
+
+</div>
+
+<div class="logo">
+  <img src="logo.png">
+</div>
+
+</div>
+
+<div class="footer">
+<button type="submit">Enviar Pesquisa</button>
+</div>
+
+</form>
+
+</div>
+
+<script>
+document.getElementById("form").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  fetch("https://script.google.com/macros/s/AKfycbyrEDKWmISLh1wKTQ7e2SWbVESj9hGazXyo76B5Zd9c8f87YfkKihC4Gn9qXD_n4SAM/exec", {
+    method: "POST",
+    body: new FormData(this)
+  });
+
+  alert("Pesquisa enviada com sucesso!");
+});
+</script>
+
+</body>
+</html>
